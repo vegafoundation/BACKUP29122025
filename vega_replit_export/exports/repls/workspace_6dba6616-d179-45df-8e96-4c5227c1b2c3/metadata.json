@@ -1,7 +1,7 @@
 {
   "repl_slug": "workspace",
   "repl_id": "6dba6616-d179-45df-8e96-4c5227c1b2c3",
-  "exported_at_utc": "2025-12-24T14:11:48.919393+00:00",
+  "exported_at_utc": "2025-12-29T11:23:03.748036+00:00",
   "env_names": [
     "COLORTERM",
     "CONNECTORS_HOSTNAME",
@@ -65,7 +65,10 @@
     "REPLIT_PYTHON_LD_LIBRARY_PATH",
     "REPLIT_RIPPKGS_INDICES",
     "REPLIT_RTLD_LOADER",
+    "REPLIT_SESSION",
     "REPLIT_SUBCLUSTER",
+    "REPLIT_USER",
+    "REPLIT_USERID",
     "REPL_HOME",
     "REPL_ID",
     "REPL_IDENTITY",
